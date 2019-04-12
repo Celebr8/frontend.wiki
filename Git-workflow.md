@@ -14,7 +14,7 @@
 3. Two branches will be constantly connected to a server. The `master` branch is the version currently in 
 production. `staging` contains the development version.
 4. Each `feature` or `bug` issue will be worked on a separate branch. The branch will be named with the name of the issue, in low caps, hyphenated (ex. `add-a-time-field-to-booking`). If the issue is a `bug`, derive it from `master` and prefix it with `hotfix-`. If the issue is a `feature`, create and merge with `staging`. If the issue is `trivial`, commit directly on `staging` (or `master` if it's urgent).
-5. For each launches, select issues that will be added to the `next` column. 
+5. For each launches, select issues that will be added to the `next` column. Create a *launch PR* and add the issue to a new milestone.
 6. Once you start working on an issue (that have been assigned to you), apply the `ongoing` tag. Move it to the `ongoing` column.
 7. Each commits will contain a summary of what have been done, followed by the issue reference (ex. `Add a time field into booking form #21`). 
 8. Once the issue have been fixed:
