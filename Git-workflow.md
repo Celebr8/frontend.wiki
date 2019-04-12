@@ -10,7 +10,7 @@
 - Apply the `frontend` and `backend` tags accordingly.
 - Apply a priority: `urgent`, regular (no tag), `not urgent` or `wontfix`.
 - Assign somebody to the issue if possible.
-- Add it to the project. If it's a (urgent) `bug` or a `trivial`, add it to `next`. Otherwise (`non-urgent/wontfix` `bug` or `feature`), add it in `backlog`).
+- Add it to the project. If it's a (urgent) `bug` or a `trivial`, add it to `next`. Otherwise (`non-urgent/wontfix` `bug` or `feature`), add it in `backlog`.
 3. Two branches will be constantly connected to a server. The `master` branch is the version currently in 
 production. `staging` contains the development version.
 4. Each `feature` or `bug` issue will be worked on a separate branch. The branch will be named with the name of the issue, in low caps, hyphenated (ex. `add-a-time-field-to-booking`). If the issue is a `bug`, derive it from `master` and prefix it with `hotfix-`. If the issue is a `feature`, create and merge with `staging`. If the issue is `trivial`, commit directly on `staging` (or `master` if it's urgent).
