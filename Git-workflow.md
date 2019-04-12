@@ -28,4 +28,4 @@
 - If everything is correct, move the card to `accepted` column.
 - If the issue isn't fixed, re-open the comment clearly what the problem is and what is the desired result. Move the card to `have issues` column.
 - Merge (or express approval in) the corresponding PR if needed. Move the card to the launch column. 
-10. **Launch the new version**: After all issues of the milestone have been closed, double-check that every issues have been correctly fixed, merge the `staging` PR and close the milestone. Move the cards from `approved` to the launch column. Archive the launch column.
+10. **Launch the new version**: After all issues of the milestone have been accepted, double-check that every issues have been correctly fixed, merge the `staging` PR and close the milestone. Move the cards from `approved` to the launch column. Archive the launch column.
