@@ -11,7 +11,6 @@
 >                        | PR                           | PR
 >                        +                              +
 >                     Hotfix branches (bug)         Feature branches
->
 
 1. Issues, PRs, commit and branches will always be named using *imperative present* (ex. "Add a time field to booking process")
 2. Issue will be tagged and sorted:
