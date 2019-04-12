@@ -17,7 +17,7 @@ production. `staging` contains the development version.
 5. For each launches, select issues that will be added to the `next` column. 
 6. Once you start working on an issue (that have been assigned to you), apply the `ongoing` tag. Move it to the `ongoing` column.
 7. Each commits will contain a summary of what have been done, followed by the issue reference (ex. `Add a time field into booking form #21`). 
-8. After you worked:
+8. Once the issue have been fixed:
 - If the issue is `trivial`, close the issue and add a message on the launch PR. 
 - If the issue is a `bug`, create a PR to merge your `hotfix-` branch to `master`.
 - If the issue is a `feature`, create a PR to merge your branch to `staging`.
