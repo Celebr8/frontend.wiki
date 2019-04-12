@@ -1,16 +1,6 @@
 # General git workflow
 
-
->                  +---------------+             +---------------+
->                  |               |     PR      |               |
->  Heroku <------+ | Master        |  <--------+ | Staging       |  <-------+  Trivial issues
->                  |               |   Launches  |               |
->                  +---------------+             +---------------+
->                        ^                              ^
->                        |                              |
->                        | PR                           | PR
->                        +                              +
->                     Hotfix branches (bug)         Feature branches
+![The Flow](https://i.imgur.com/5982BkK.png)
 
 1. Issues, PRs, commit and branches will always be named using *imperative present* (ex. "Add a time field to booking process")
 2. Issue will be tagged and sorted:
