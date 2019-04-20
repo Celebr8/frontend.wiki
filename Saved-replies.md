@@ -36,3 +36,9 @@ I am working on it.
 - Place the card in `ongoing` column
 - Tag it with `ongoing`
 ```
+
+### Validated
+
+```
+The issue have been correctly implemented / fixed. PR number *Reference PR here* have been merged.\
+```
