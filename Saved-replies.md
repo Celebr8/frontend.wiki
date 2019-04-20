@@ -1,5 +1,7 @@
 Here are the saved replies we can use to automate processes:
 
+### Asking for validation
+
 ```
 **What have been done**: 
 **Pushed to**: (branch)
@@ -14,3 +16,19 @@ Here are the saved replies we can use to automate processes:
 - Move the card to have issues column.
 - Merge (or express approval in) the corresponding PR if needed. Move the card to the launch column.
 ```
+
+### Did not pass validation
+
+**What's wrong**: 
+**How it should be**: 
+
+I moved the corresponding card to `Still have issues` column on the board and I reopen the issue.
+
+### I am working on it
+
+I am working on it. 
+
+**Work on it**:
+
+- Place the card in `ongoing` column
+- Tag it with `ongoing`
