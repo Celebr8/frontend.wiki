@@ -26,3 +26,8 @@
 * Populate Community Guidelines
 * Update the Fees table
 * Fix link in the FAQ
+
+### Version `2.1.5`
+
+* Create the Recommend page
+* Add a redirection when no listings are found
