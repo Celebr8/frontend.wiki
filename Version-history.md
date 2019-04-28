@@ -1,4 +1,4 @@
-## Version 2.2.x
+## Version `2.2.x` (in developement)
 
 * Improve the corporate and Birthday deal (now called "Birthday Gift" and "Corporate Benefits").
 
