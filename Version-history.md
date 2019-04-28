@@ -11,3 +11,7 @@
 ### Version `2.1.2`
 
 * Remove point 3.3 of Benefits T&C
+
+### Version `2.1.3`
+
+* Add a version number in the footer
