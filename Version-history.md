@@ -19,3 +19,4 @@
 ### Version `2.1.4`
 
 * Put back capitalisation in Deals page
+* Populate Community Guidelines
