@@ -1,4 +1,8 @@
-## Version `2.1.0`
+## Version 2.2.x
+
+* Improve the corporate and Birthday deal (now called "Birthday Gift" and "Corporate Benefits").
+
+## Version `2.1.x` (in production)
 
 *  launch the new Help Center, Deals page and Legals. 
 *  get rid of Squarespace
