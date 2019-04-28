@@ -24,3 +24,5 @@
 
 * Put back capitalisation in Deals page
 * Populate Community Guidelines
+* Update the Fees table
+* Fix link in the FAQ
