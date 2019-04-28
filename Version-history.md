@@ -15,3 +15,7 @@
 ### Version `2.1.3`
 
 * Add a version number in the footer
+
+### Version `2.1.4`
+
+* Put back capitalisation in Deals page
