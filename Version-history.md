@@ -31,3 +31,4 @@
 
 * Create the Recommend page
 * Add a redirection when no listings are found
+* Remove FAQ label from FAQ pages
