@@ -20,7 +20,7 @@
 
 * Add a version number in the footer
 
-### Version `2.1.4`
+### Version `2.1.4` (stable)
 
 * Put back capitalisation in Deals page
 * Populate Community Guidelines
