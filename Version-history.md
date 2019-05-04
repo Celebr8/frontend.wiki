@@ -3,6 +3,7 @@
 * Improve the corporate and Birthday deal (now called "Birthday Gift" and "Corporate Benefits").
 * Change the position of the euro sign in the recommend page redirection (when no listings are founds)
 * Create a new Recommend Reward page #158
+* Fix page selection for DealsHelpPage #176
 
 ## Version `2.1.x` (in production)
 
