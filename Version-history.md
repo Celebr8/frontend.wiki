@@ -1,6 +1,6 @@
-## Version `2.2.x` (in developement)
+## Version `2.2.x` (in production)
 
-### Version `2.2.0`
+### Version `2.2.0` (stable)
 
 * Improve the corporate and Birthday deal (now called "Birthday Gift" and "Corporate Benefits").
 * Change the position of the euro sign in the recommend page redirection (when no listings are founds)
