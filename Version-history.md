@@ -1,5 +1,7 @@
 ## Version `2.2.x` (in developement)
 
+### Version `2.2.0`
+
 * Improve the corporate and Birthday deal (now called "Birthday Gift" and "Corporate Benefits").
 * Change the position of the euro sign in the recommend page redirection (when no listings are founds)
 * Create a new Recommend Reward page #158
@@ -13,7 +15,7 @@
 * Change Providers to Publicans #175
 * Change Deals to Benefits #177
 
-## Version `2.1.x` (in production)
+## Version `2.1.x`
 
 *  launch the new Help Center, Deals page and Legals. 
 *  get rid of Squarespace
