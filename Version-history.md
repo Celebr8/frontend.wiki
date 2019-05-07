@@ -4,6 +4,14 @@
 * Change the position of the euro sign in the recommend page redirection (when no listings are founds)
 * Create a new Recommend Reward page #158
 * Fix page selection for DealsHelpPage #176
+* Include the UK in the Deals page's top phrase. #190
+* Replace "price per night" in booking breakdown #144
+* Remove the end date in host inbox #145
+* Improve landing page main button CTA text #182
+* Add Recommend Gift link when no pubs found #162
+* Add Benefits terms in a Legal page #160
+* Change Providers to Publicans #175
+* Change Deals to Benefits #177
 
 ## Version `2.1.x` (in production)
 
