@@ -19,3 +19,9 @@ This document will reference all uses cases of the website for test purposes
 ### Adding a pub
 
 > Our test user is a publican, and want to add his establishment into the system. S.he clicks on "Add a pub", and enter the requested informations 
+
+> Our publican wants to edit his/her listing. Publican signs into platform and clicks on profile avatar. S.he clicks on "Your Listings" which displays all current listings. Under the listing in questions, the publican clicks "Edit Listing". S.he then makes the necessary changes and then clicks "Save" - completing the user goal. 
+
+> Our publican needs to change his/her profile settings. S.he Publican signs into platform and clicks on profile avatar. S.he clicks on "Profile Settings" displaying the Profile Settings page. S.he makes the necessary changes and the clicks "Save" - completing the user goal. 
+
+> Our publican needs to change his/her account settings. S.he Publican signs into platform and clicks on profile avatar. S.he clicks on "Account Settings" displaying the Account Settings page. S.he makes the necessary changes and the clicks "Save" - completing the user goal.
