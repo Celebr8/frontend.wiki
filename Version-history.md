@@ -1,4 +1,22 @@
-## Version `2.2.x` (in production)
+## Version `2.3.x` (in production)
+
+### Version `2.3.0`
+
+* Add custom informations request on Contact form #136
+* Improve how much to how many people in party booking #223
+* React to occasion selection in booking process #143
+* Merge the frontend repository with upstream (Sharetribe Flex) #116
+* Change the background image #210
+* Improve T&Cs to include benefits #216
+* Improve Corporate Benefit T&Cs #217
+* Improve corporate benefit page #205
+* Replace links to Contact Us page #204
+* Improve benefits page in help centre #202
+* Improve copy in main deals page #200
+* Improve main message in landing page #194
+* Improve the birthday message in landing page #195
+
+## Version `2.2.x`
 
 ### Version `2.2.0` (stable)
 
