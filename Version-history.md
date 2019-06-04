@@ -1,5 +1,10 @@
 ## Version `2.3.x` (in production)
 
+### Version `2.3.1`
+
+* Improve Corporate Benefit page v2 #219
+* Lint translations/en.json 
+
 ### Version `2.3.0`
 
 * Add custom informations request on Contact form #136
