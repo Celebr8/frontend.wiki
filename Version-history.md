@@ -1,5 +1,10 @@
 ## Version `2.3.x` (in production)
 
+### Version `2.3.2`
+
+* Change the cookie policy link #212
+* Add missing translations #224:w 
+
 ### Version `2.3.1`
 
 * Improve Corporate Benefit page v2 #219
