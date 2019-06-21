@@ -16,7 +16,7 @@
 ### Version `2.3.2`
 
 * Change the cookie policy link #212
-* Add missing translations #224:w 
+* Add missing translations #224
 
 ### Version `2.3.1`
 
