@@ -1,4 +1,17 @@
-## Version `2.3.x` (in production)
+## Version `2.5.0` (in development)
+## Version `2.4.0` (in production)
+
+* Implement message at the end of search scrolling #236
+* Fix next step to Photos in listing a pub #228
+* Change the font in booking agenda #142
+* Replace old logos with new logos #232
+* Improve fees message in booking page #221
+* Fix the common space type on listing list #224
+* Change Per night to Deposit #320
+* Clean the Logo view at the top of the page #222
+* Change party time from 24 hour format to 12h #220
+
+## Version `2.3.x`
 
 ### Version `2.3.2`
 
