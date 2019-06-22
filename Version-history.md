@@ -1,5 +1,10 @@
-## Version `2.5.0` (in development)
-## Version `2.4.0` (in production)
+## Version `2.5.x` (in development)
+## Version `2.4.x` (in production)
+### Version 2.4.1
+
+* Fix an error on the recommend a pub form
+
+### Version `2.4.0`
 
 * Implement message at the end of search scrolling #236
 * Fix next step to Photos in listing a pub #228
